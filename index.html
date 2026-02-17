@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Creative Developer</title>
+    <meta name="description" content="Portfolio of a creative web developer specializing in modern web experiences.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cursor Follower -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">Dev<span class="highlight">.</span></a>
+
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Work</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" aria-label="Toggle theme">
+                <i class="fas fa-moon"></i>
+            </button>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <div class="hero-text" data-aos="fade-up">
+                    <span class="subtitle">Hello, I'm</span>
+                    <h1 class="title">Alex <span class="gradient-text">Morgan</span></h1>
+                    <h2 class="role">I build <span class="typewriter"></span></h2>
+                    <p class="description">
+                        A passionate Full Stack Developer crafting seamless digital experiences with modern technologies
+                        and creative design.
+                    </p>
+                    <div class="cta-group">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-image" data-aos="fade-left">
+                    <div class="blob-wrapper">
+                        <div class="blob"></div>
+                        <!-- Placeholder for user image, using a gradient placeholder for now -->
+                        <div class="img-placeholder">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-down">
+                <span class="scroll-text">Scroll</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Who I Am</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-stats">
+                        <div class="stat-card glass">
+                            <h3>03+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-card glass">
+                            <h3>50+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat-card glass">
+                            <h3>20+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+
+                    <div class="about-text">
+                        <h3>Transforming ideas into <span class="highlight">digital reality</span>.</h3>
+                        <p>
+                            I specialize in building robust and scalable web applications. My journey started with a
+                            curiosity for how things work on the internet, which led me to dive deep into frontend and
+                            backend technologies.
+                        </p>
+                        <p>
+                            When I'm not coding, you can find me exploring new tech trends, contributing to open source,
+                            or enjoying a good cup of coffee while sketching UI ideas.
+                        </p>
+                        <a href="#" class="btn btn-text">Download CV <i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section bg-alt">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">My Toolbox</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <div class="skill-category glass">
+                        <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript (ES6+)</span>
+                            <span class="tag">React.js</span>
+                            <span class="tag">Tailwind CSS</span>
+                            <span class="tag">Vue.js</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skill-category glass">
+                        <h3><i class="fas fa-server"></i> Backend</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Express</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Django</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-category glass">
+                        <h3><i class="fas fa-tools"></i> Tools</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Git & GitHub</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">AWS</span>
+                            <span class="tag">Figma</span>
+                            <span class="tag">VS Code</span>
+                            <span class="tag">Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Portfolio</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card glass" data-tilt>
+                        <div class="project-image">
+                            <!-- Placeholder gradient -->
+                            <div class="img-gradient gradient-1"></div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                            </div>
+                            <h3>E-Commerce Platform</h3>
+                            <p>A full-featured online store with cart functionality, payment integration, and admin
+                                dashboard.</p>
+                            <div class="project-links">
+                                <a href="#" title="View Code"><i class="fab fa-github"></i></a>
+                                <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass" data-tilt>
+                        <div class="project-image">
+                            <div class="img-gradient gradient-2"></div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span>Vue.js</span>
+                                <span>Firebase</span>
+                            </div>
+                            <h3>Task Management App</h3>
+                            <p>Real-time collaborative task manager with drag-and-drop kanban boards and team chat.</p>
+                            <div class="project-links">
+                                <a href="#" title="View Code"><i class="fab fa-github"></i></a>
+                                <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card glass" data-tilt>
+                        <div class="project-image">
+                            <div class="img-gradient gradient-3"></div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Three.js</span>
+                            </div>
+                            <h3>3D Data Visualization</h3>
+                            <p>Interactive 3D dashboard visualizing complex datasets for financial analysis.</p>
+                            <div class="project-links">
+                                <a href="#" title="View Code"><i class="fab fa-github"></i></a>
+                                <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section bg-alt">
+            <div class="container">
+                <div class="contact-wrapper glass">
+                    <div class="contact-info">
+                        <h3>Let's Talk</h3>
+                        <p>Have a project in mind or just want to say hi? Feel free to reach out!</p>
+
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@example.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>New York, USA</span>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" placeholder="Your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Send Message <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; <span id="year"></span> Alex Morgan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
