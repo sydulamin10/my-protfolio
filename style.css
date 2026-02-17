@@ -339,18 +339,43 @@ img {
     }
 }
 
-.img-placeholder {
-    width: 100%;
+.profile-img {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    /* Adjust based on image aspect ratio */
+    height: auto;
+    max-height: 110%;
+    /* Allow it to slightly overlap top if needed, or stay within */
+    object-fit: cover;
+    z-index: 1;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
+    border-radius: 20px;
+    /* Slight rounding if it's a square image */
+    clip-path: circle(70% at 50% 40%);
+    /* Optional: Clip to a circle/blob shape if it's a rectangular photo */
+}
+
+/* Remove the clip-path if the user wants the full rectangular image, 
+   but for a blob design, a cut-out or masked image usually looks better. 
+   I'll start without the clip-path for now as I don't know the image type. 
+   Actually, let's use a border-radius that matches the blob slightly or just a standard shape.
+*/
+
+.profile-img {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    max-width: 100%;
     height: 100%;
-    background: var(--glass-bg);
+    object-fit: contain;
+    /* Ensure the whole face is visible */
+    z-index: 1;
     border-radius: var(--radius-lg);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 5rem;
-    color: var(--accent);
-    border: var(--glass-border);
-    backdrop-filter: blur(5px);
 }
 
 /* Scroll Down Indicator */
